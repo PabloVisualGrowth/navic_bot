@@ -24,6 +24,11 @@ async def main() -> None:
     if not token:
         raise RuntimeError("TELEGRAM_BOT_TOKEN is not set in the environment.")
 
+    if os.environ.get("OPENAI_API_KEY"):
+        log.info("OPENAI_API_KEY detected — AI features enabled.")
+    else:
+        log.warning("OPENAI_API_KEY not set — AI features will be disabled.")
+
     host = os.environ.get("SERVER_HOST", "0.0.0.0")
     port = int(os.environ.get("PORT") or os.environ.get("SERVER_PORT", "8080"))
 

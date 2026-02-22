@@ -6,3 +6,6 @@ aiohttp==3.9.5
 
 # Environment variable loading
 python-dotenv==1.0.1
+
+# OpenAI API client
+openai>=1.0.0
