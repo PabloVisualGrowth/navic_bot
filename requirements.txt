@@ -1,0 +1,8 @@
+# Telegram bot framework
+python-telegram-bot==21.6
+
+# Async HTTP server
+aiohttp==3.9.5
+
+# Environment variable loading
+python-dotenv==1.0.1
