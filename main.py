@@ -25,7 +25,7 @@ async def main() -> None:
         raise RuntimeError("TELEGRAM_BOT_TOKEN is not set in the environment.")
 
     host = os.environ.get("SERVER_HOST", "0.0.0.0")
-    port = int(os.environ.get("SERVER_PORT", "8080"))
+    port = int(os.environ.get("PORT") or os.environ.get("SERVER_PORT", "8080"))
 
     log.info("Starting navic_bot …")
 
